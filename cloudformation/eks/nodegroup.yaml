@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  NodeGroup:
+    Type: AWS::EKS::Nodegroup
+    Properties:
+      NodegroupName: fintech-ng
+      ClusterName: fintech-eks
+      NodeRole: arn:aws:iam::123456789012:role/EKSNodeRole
+      Subnets: []

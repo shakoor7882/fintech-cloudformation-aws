@@ -1,0 +1,13 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  FinTechLambda:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.11
+      Handler: index.handler
+      Role: arn:aws:iam::123456789012:role/LambdaRole
+      Code:
+        ZipFile: |
+          def handler(event, context):
+              return {"statusCode":200,"body":"FinTech API OK"}

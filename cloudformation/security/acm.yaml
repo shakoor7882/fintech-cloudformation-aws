@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  FinTechCert:
+    Type: AWS::CertificateManager::Certificate
+    Properties:
+      DomainName: fintech.example.com
+      ValidationMethod: DNS

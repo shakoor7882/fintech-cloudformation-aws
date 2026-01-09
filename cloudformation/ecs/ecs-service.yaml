@@ -1,0 +1,7 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  ECSService:
+    Type: AWS::ECS::Service
+    Properties:
+      DesiredCount: 2

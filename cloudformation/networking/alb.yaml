@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  ALB:
+    Type: AWS::ElasticLoadBalancingV2::LoadBalancer
+    Properties:
+      Scheme: internet-facing
+      Subnets: []

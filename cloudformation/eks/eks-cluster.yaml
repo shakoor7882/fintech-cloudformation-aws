@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+  EKSCluster:
+    Type: AWS::EKS::Cluster
+    Properties:
+      Name: fintech-eks
+      RoleArn: arn:aws:iam::123456789012:role/EKSRole
+      ResourcesVpcConfig:
+        SubnetIds: []
